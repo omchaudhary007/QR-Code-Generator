@@ -1,0 +1,1 @@
+Live link: https://qrcodes-generators.netlify.app/
